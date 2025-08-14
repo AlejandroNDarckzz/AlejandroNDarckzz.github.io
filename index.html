@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Sazón</title>
+  <link rel="stylesheet" href="Style.css">
+
+</head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <header>
+    <img src="img/Logo_El Sazon.png" alt="El Sazón" width="90" style="float: left; margin-left: 50px;" > <h2>El Sazón</h2>
+    <button id="modoOscuroBtn">🌙 Modo oscuro</button>
+  </header>
+
+  <h1>Platillos</h1>
+
+  <section class="container">
+    <div class="dish">
+      <img src="img/Chilaquiles.jpg" alt="Chilaquiles">
+      <div class="dish-description">
+        <h3>Chilaquiles</h3>
+        <p>Chilaquiles rojos con queso y crema con huevos al gusto.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Caldo de res.jpg" alt="Caldo de res">
+      <div class="dish-description">
+        <h3>Caldo de Res</h3>
+        <p>Caldo rojo de Res con vegetales.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Ceviche.jpg" alt="Ceviche">
+      <div class="dish-description">
+        <h3>Ceviche</h3>
+        <p>Ceviche con varios tipos de mariscos y acompañado de saladitas.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Mole.jpg" alt="Mole rojo">
+      <div class="dish-description">
+        <h3>Mole rojo</h3>
+        <p>Tradicional Mole rojo de pollo con arroz.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Chile en nogada.jpg" alt="Chile en nogada">
+      <div class="dish-description">
+        <h3>Chile en Nogada</h3>
+        <p>Tradicional Chile poblano capeado en huevo y bañado en nogada con nueces y granada.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Enchiladas.jpg" alt="Enchiladas">
+      <div class="dish-description">
+        <h3>Enchiladas</h3>
+        <p>Enchiladas rellenas de pollo bañadas en salsa, queso y crema.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Pozole.jpg" alt="Pozole">
+      <div class="dish-description">
+        <h3>Pozole</h3>
+        <p>Clásico pozole con maíz, carne de cerdo lechuga, aguacate y rabano.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Picaditas.jpg" alt="Picaditas">
+      <div class="dish-description">
+        <h3>Picaditas</h3>
+        <p>Picaditas con crema y queso o al gusto.</p>
+      </div>
+    </div>
+    <div>
+      <div class="dish">
+        <img src="img/Lasaña.jpg" alt="Lasaña">
+        <div class="dish-description">
+          <h3>Lasaña</h3>
+          <p>Lasaña con ensalada y papa horneada.</p>
+        </div>
+      </div>
+  </section>
+
+  <h1>Bebidas</h1>
+
+  <section class="container">
+    <div class="dish">
+      <img src="img/Limonada.jpg" alt="Limonada">
+      <div class="dish-description">
+        <h3>Limonada</h3>
+        <p>Refresacante limonada gaseosa.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Aguas frescas.jpg" alt="Agua de piña">
+      <div class="dish-description">
+        <h3>Aguas frescas</h3>
+        <p>Aguas frescas deliciosas y de muchos sabores.</p>
+        <label for="menu">Ver opciones:</label>
+        <select id="menu" name="menu">
+          <option value="inicio">...</option>
+          <option value="Aguaf1">Piña</option>
+          <option value="Aguaf2">Fresa</option>
+          <option value="Aguaf3">Guayaba</option>
+          <option value="Aguaf4">Maracuya</option>
+          <option value="Aguaf5">Naranja</option>
+        </select>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/Refrescos.jpg" alt="Refrescos">
+      <div class="dish-description">
+        <h3>Refrescos</h3>
+        <p>Refresco de envase para acompañar su comida.</p>
+        <label for="menu">Ver opciones:</label>
+        <select id="menu" name="menu">
+          <option value="inicio">...</option>
+          <option value="refresco1">Coca Cola</option>
+          <option value="refresco2">Yoli</option>
+          <option value="refresco3">Fanta</option>
+          <option value="refresco4">Sprite</option>
+          <option value="refresco5">Fresca</option>
+          <option value="refresco6">Manzanita</option>
+          <option value="refresco7">Pepsi</option>
+        </select>
+      </div>
+  </section>
+
+  <marquee behavior="alternate" direction="Right"> <h1>PROMOCION ESPECIAL DURANTE TODO JULIO !!!</h1></marquee>
+
+  <section class="container">
+    <div class="Promo">
+      <img src="img/Promo Julio.png" alt="Promocion de Julio">
+    </div>
+  </section>
+  
+<button id="btnArriba" title="Ir arriba">⬆</button>
+
+  <footer>
+    <p>Síguenos en nuestras redes sociales</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/share/1XhFVstfCj/" target="_blank" title="Facebook"><img src="img\Logo_Facebook.png" width="20" alt="Facebook El Sazón"></a>
+    </div>
+    <p>&copy; 2025 El Sazón. Todos los derechos reservados.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
